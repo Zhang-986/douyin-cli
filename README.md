@@ -1,8 +1,38 @@
-# 中文抖音 CLI · douyin-cli-zh
+# 抖音 CLI · douyin-cli
 
-面向中文开发者的抖音命令行工具入门、使用示例与常见问题。围绕抖音热搜、公开视频信息、JSON 数据导出、HTTP API 和 MCP，帮助你把命令行接入自己的工作流。
+抖音开放 CLI 与 Skill 安装、扫码登录，以及社区抖音命令行工具的使用指南和示例。
 
-**当前定位：中文文档与示例仓库。** 本仓库尚未提供独立 CLI 程序；以下 `douyin` 命令来自 [tamnd/douyin-cli](https://github.com/tamnd/douyin-cli)。我们整理中文使用路径，保留上游来源，不代表抖音或字节跳动官方。
+**当前定位：文档与示例仓库，尚未提供独立 CLI 程序。** 本项目独立维护，不代表抖音或字节跳动官方。
+
+## 让 AI Agent 安装并引导登录
+
+复制下面这段话，发送给支持执行命令和读取 Skill 的 AI Agent：
+
+```text
+参考这份指南安装抖音开放 CLI 和 Skill，并引导我登录：
+https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md
+
+请按我的操作系统执行安装，展示本次登录二维码，等我在抖音 App 中扫码确认后，再检查登录是否成功。
+```
+
+- **安装内容**：抖音开放 CLI 与配套 Skill，支持的平台详见安装指南。这是开发工具安装入口，不是抖音手机 App 下载地址。
+- **授权方式**：使用抖音 App 扫描 Agent 展示的二维码，并确认授权。
+- **登录有效期**：以 CLI 返回的实际授权状态为准。需要重新授权时，由 Agent 展示新的二维码，你仍需扫码确认。
+- **关于 24 小时**：当前安装指南中的 24 小时指普通命令检查更新的间隔，不能据此认定登录会话有效期为 24 小时。
+
+来源：[抖音开放 CLI 安装指南](https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md)。
+
+安装后可查看帮助或手动登录：
+
+```bash
+douyin-open-cli --help
+douyin-open-cli auth login
+douyin-open-cli auth status
+```
+
+## 社区工具 douyin
+
+以下 `douyin` 命令来自 [tamnd/douyin-cli](https://github.com/tamnd/douyin-cli)，与上面的 `douyin-open-cli` 是不同工具。安装命令、账号授权和能力范围不能混用。
 
 ## 快速开始
 
@@ -43,7 +73,7 @@ brew install tamnd/tap/douyin
 
 ## 文档导航
 
-- [中文使用指南](docs/usage.md)
+- [使用指南](docs/usage.md)
 - [常见问题与能力边界](docs/faq.md)
 - [贡献说明](CONTRIBUTING.md)
 - [上游项目与许可证](https://github.com/tamnd/douyin-cli)
@@ -54,11 +84,11 @@ brew install tamnd/tap/douyin
 
 ## 参与与反馈
 
-欢迎通过 Issues 提交中文文档建议、安装问题和脱敏后的报错。请附操作系统、CLI 版本、执行命令和预期结果。不要提交 Cookie、Token、手机号或私人数据。
+欢迎通过 Issues 提交文档建议、安装问题和脱敏后的报错。请附操作系统、CLI 版本、执行命令和预期结果。不要提交 Cookie、Token、手机号或私人数据。
 
 计划补充：跨平台安装说明、真实环境验证记录、常见错误排查。功能完成后再标注可用。
 
-搜索关键词：中文抖音 CLI、抖音命令行工具、Douyin CLI、抖音热搜、JSON 导出、MCP 中文指南。
+搜索关键词：抖音 CLI、抖音命令行工具、Douyin CLI、抖音热搜、JSON 导出、MCP 指南。
 
 ## 许可与致谢
 
